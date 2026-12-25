@@ -16,5 +16,7 @@ This project demonstrates the basic Matrix Operations using the C programming la
 5. Matrix Operations
    
 Author - Sneha Das
+
 Internship: CodeAlpha C Programming Internship
+
 Task: Task 2 - Matrix Operations
